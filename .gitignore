@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.myenv2/
+.venv/
+cache/
+catboost_info/
+models/
+*.zip
+feedback_log.csv
+post_event_feedback.jsonl
+diversion_map.html
+.ipynb_checkpoints/
+.DS_Store
